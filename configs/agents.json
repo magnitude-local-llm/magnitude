@@ -1,0 +1,6 @@
+{
+  "engine": "magnitude",
+  "openai_base_url": "http://127.0.0.1:4141/v1",
+  "offline_only": true,
+  "clients": ["claude-code", "codex", "opencode", "cline", "pi", "hermes", "openclaw"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "magnitude-tier-planner",
+  "version": "0.9.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "plan": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
